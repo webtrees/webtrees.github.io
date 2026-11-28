@@ -639,6 +639,12 @@ individuals, families, names, places, ages and lifespans — in a clean, respons
 
 ----------
 
+### Story of the Day - by Julien Mayeur - `2.2` - [website](https://github.com/julienmayeur/webtrees-story-of-the-day)
+
+Features a different person each day on the tree or personal homepage, with an excerpt from an existing story or narrative note, a portrait when available, and a relationship link for members linked to an individual.
+
+----------
+
 ### Tagging Service Manager (TSM) - by H&Hwt - `2.1` - `2.2` - [website](https://github.com/huhwt/huhwt-tsm)
 
 This module implements a service that works on 'Shared Notes' (sNOTES). TSM provides a structure for how an sNOTE is to be defined: A defined prefix - by default 'TAG:' (can be edited/extended as desired in the settings) - enables the targeted selection and identification of sNOTES. They can be assigned or removed in one step across all data records collected in the ClippingsCart. Confirmations are suspended for these overall actions, but are documented individually in the logs as usual.
