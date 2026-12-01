@@ -5,8 +5,8 @@ date:   2026-12-01
 order:  1
 ---
 
-| Schema version | webtrees release(s) |
-|---:|---|
+| Schema version | webtrees release |
+|---------------:|------------------|
 | 1 | 1.0.0 |
 | 2 | 1.0.4 |
 | 4 | 1.0.5 |
