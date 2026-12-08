@@ -48,6 +48,7 @@ If you have any problems with these installers, please contact the provider dire
 * [Yunohost][YUNOHOST]
 * [Fedora Copr][COPR]
 * [Proxmox][PROXMOXHELPER]
+* [Weeny Cloud][WEENY]
 
 [DOCKER]: https://hub.docker.com/r/dtjs48jkt/webtrees
 [DOCKERCOMPOSE]: https://hub.docker.com/r/nathanvaughn/webtrees
@@ -61,3 +62,4 @@ If you have any problems with these installers, please contact the provider dire
 [YUNOHOST]: https://install-app.yunohost.org/?app=webtrees
 [COPR]: https://copr.fedorainfracloud.org/coprs/castedo/webtrees
 [PROXMOXHELPER]: https://community-scripts.org/scripts/webtrees
+[WEENY]: https://weeny.cloud/recipes/webtrees
