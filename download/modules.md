@@ -164,12 +164,6 @@ Adds a configurable Enhanced Hourglass home-page chart block, with separate ance
 
 ----------
 
-### Enhanced Family Book Chart  - by elysch - `2.0` - `2.1` - `2.2` - [website](https://github.com/elysch/webtrees-mitalteli-chart-family-book/)
-
-A chart of an individual’s ancestors and descendants, as a family book (enhanced with marriages, images, and more).
-
-----------
-
 ### Extend User Menu - by Joppla - `2.2` - [website](https://codeberg.org/Joppla/Webtrees-ExtendUserMenu)
 
 Adds custom dropdown menus to the user menu in the header. The administrator manages the menus and links in the control panel. Only http:// and https:// links are allowed, and a Dutch translation is included.
@@ -460,6 +454,44 @@ An XML endpoint for the CompGen ‘meta-search’ is provided at meta.genealogy.
 
 ----------
 
+### ⛮ (Mitalteli) Enhanced Family Book Chart  - by elysch - `2.0` - `2.1` - `2.2` - `2.3` - [website](https://github.com/elysch/webtrees-mitalteli-chart-family-book/)
+
+A chart of an individual’s ancestors and descendants, as a family book (enhanced with marriages, images, and more).
+
+----------
+
+### ⛮ (Mitalteli) Event Reminders - by elysch - `2.0` - `2.1` - `2.2` - `2.3` - [website](https://github.com/elysch/webtrees-mitalteli-reminders/)
+
+A module that emails family members a personalised digest of **upcoming events** among their relatives (birthdays and, optionally, wedding anniversaries), and adds a relationship-aware panel to every individual's page.
+
+This is a fork from https://github.com/jbh4x82/wt_reminders
+
+Requires PHP 7.4+
+
+----------
+
+### ⛮ (Mitalteli) Miscelaneous features - by elysch - `2.1` - `2.2` - `2.3` - [website](https://github.com/elysch/webtrees-mitalteli-misc-features)
+
+A module that adds several enhancements, packaged as a drop-in module so no core files need to be patched.
+  1. UID/UUID references in markdown → hyperlinks (🛑⚠️ Critical Performance Warning (Scalability Limits) **Severe Slowdowns on Large Trees (UID / _UID Searches)**. I suggest to review the README file)
+  2. Improved UID / UUID general and advanced search pages
+  3. Extended birth / death / burial place advanced search page
+  4. COHABITATION marriage type
+
+----------
+
+### ⛮ (Mitalteli) Research Tasks report - by elysch - `2.0` - `2.1` - `2.2` - `2.3` - [website](https://github.com/elysch/webtrees-mitalteli-report-researchtasks/)
+
+A module to add a Research Tasks report. When you are researching for your genealogical tree, sometimes you are following a line of information and find other lines of information that you don't want to follow right away. There has always been an option to add Research Tasks in families and individuals. Particularly, I think the current box about them is not very helpful since there is no way to search, filter or categorize them. Using this new module, you can add filters by date, user, word, etc. If you always use some particular words in your research tasks, for different classifications, it becomes easy to find what you want.
+
+----------
+
+### ⛮ (Mitalteli) Show XREF and UID identifier strings - by elysch - `2.0` - `2.1` - `2.2` - `2.3` - [website](https://github.com/elysch/webtrees-mitalteli-show-xref/)
+
+A module to show the XREF and UID identifier strings. It adds a sidebar in the individual page with the current individual, all his/her families and families individuals with their identifier strings.
+
+----------
+
 ### Modern Theme - by JessewebDotCom - `2.1.16` - [website](https://github.com/JesseWebDotCom/webtrees-theme-modern)
 
 This theme optimizes Webtrees for ease of use, whether viewing from a desktop or mobile device, while trying to bring a look and feel more like today's popular pay-as-you-go family tree services.
@@ -594,12 +626,6 @@ This module presents the structure of a repository and its sources in a hierarch
 
 ----------
 
-### Research Tasks report - by elysch - `2.0` - `2.1` - `2.2` - [website](https://github.com/elysch/webtrees-mitalteli-report-researchtasks/)
-
-A module to add a Research Tasks report. When you are researching for your genealogical tree, sometimes you are following a line of information and find other lines of information that you don't want to follow right away. There has always been an option to add Research Tasks in families and individuals. Particularly, I think the current box about them is not very helpful since there is no way to search, filter or categorize them. Using this new module, you can add filters by date, user, word, etc. If you always use some particular words in your research tasks, for different classifications, it becomes easy to find what you want.
-
-----------
-
 ### Rural Theme - by jon48 - `1.7` - `2.2` - [website](https://github.com/jon48/webtrees-theme-rural) - [demo](https://genea.jaubart.com/wt)
 
 The Rural theme is mainly based on brown tones, as a tribute to the earth our ancestors used to cultivate, with some green, color of nature. A companion of webtrees for over a decade now, its characteric layout is still organised around the main genealogical content being wrapped within a responsive white panel on a brown background.
@@ -611,12 +637,6 @@ The header image can be customised, by adding a personal image `header.png` in t
 ### Sammlungen - by Thomas Bugge - `2.2` - [website](https://github.com/thobgg/webtrees-sammlungen)
 
 Photo and document collections inside webtrees, including archive files that are not GEDCOM media objects. Gallery and lightbox with an EXIF/XMP editor that writes metadata back into the image files and keeps it in sync with the person links in the tree.
-
-----------
-
-### Show XREF and UID identifier strings - by elysch - `2.0` - `2.1` - `2.2` - [website](https://github.com/elysch/webtrees-mitalteli-show-xref/)
-
-A module to show the XREF and UID identifier strings. It adds a sidebar in the individual page with the current individual, all his/her families and families individuals with their identifier strings.
 
 ----------
 
