@@ -49,6 +49,7 @@ If you have any problems with these installers, please contact the provider dire
 * [Fedora Copr][COPR]
 * [Proxmox][PROXMOXHELPER]
 * [Weeny Cloud][WEENY]
+* [Pethost][PETHOST]
 
 [DOCKER]: https://hub.docker.com/r/dtjs48jkt/webtrees
 [DOCKERCOMPOSE]: https://hub.docker.com/r/nathanvaughn/webtrees
@@ -63,3 +64,4 @@ If you have any problems with these installers, please contact the provider dire
 [COPR]: https://copr.fedorainfracloud.org/coprs/castedo/webtrees
 [PROXMOXHELPER]: https://community-scripts.org/scripts/webtrees
 [WEENY]: https://weeny.cloud/recipes/webtrees
+[PETHOST]: https://pethost.dev/templates/webtrees/
