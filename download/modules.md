@@ -711,7 +711,7 @@ An interactive map with a timeline for exploring the geographic history of your 
 
 ----------
 
-### Topola Interactive Tree - by PeWu - `1.7` - `2.0` - [website](https://github.com/PeWu/topola-webtrees)
+### Topola Interactive Tree - by PeWu - `1.7` - `2.2` - [website](https://github.com/PeWu/topola-webtrees)
 
 An interactive tree, showing ancestors and descendants.
 
