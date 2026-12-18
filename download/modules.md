@@ -519,6 +519,12 @@ This custom webtrees module sends notifications to Telegram about significant fa
 
 ----------
 
+### Telegram Tree - by Sergey Nazarov - `2.2` - [website](https://github.com/serjnazarov/webtrees-telegram-tree)
+
+Turns a Telegram bot into a family-tree assistant: find a person and receive a PNG chart of their ancestors, descendants or an hourglass tree; get birthdays, wedding anniversaries and memorial dates; ask how two people are related; view a “me in the tree” card and tree statistics. Privacy settings are respected. Works on ordinary shared hosting — a single Cron URL handles incoming updates and the digest, with no SSH or `exec()` required.
+
+----------
+
 ### OAuth 2.0 Client - by Jefferson49 - `2.1 - 2.2` - [website](https://github.com/Jefferson49/webtrees-oauth2-client) - [demo](https://musterverein.genonline.de/index.php/en/start-page-with-navigation-bar)
 
 This module provides [OAuth 2.0](https://en.wikipedia.org/wiki/OAuth) single sign on (SSO) to webtrees with authorization providers. If offered by the authorization provider, multi factor authorization (MFA) can be used for webtrees sign in.
