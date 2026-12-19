@@ -158,6 +158,12 @@ colours and PNG/SVG export.
 
 ----------
 
+### Direct Ancestor Paths - by Gerrit van Doorn - `2.1` - `2.2` - [website](https://github.com/ghvandoorn/webtrees-direct-ancestors)
+
+A standalone chart module that finds and visualizes all direct ancestor/descendant paths between one or more descendants and a target ancestor — designed for trees with pedigree collapse. Displays either an interactive merged DAG diagram (using native webtrees chart boxes with generation alignment, convergence and shared-ancestor badges, optional spouses, fullscreen mode, and SVG/PNG export with optional age-based anonymization) or a shortest-first path list, along with the direct-path Coefficient of Relationship contribution.
+
+----------
+
 ### Enhanced Charts - by Ron Taylor - `2.2` - [website](https://github.com/haylau-ronzo/enhanced-charts)
 
 Adds a configurable Enhanced Hourglass home-page chart block, with separate ancestor and descendant generation counts, optional spouses and root siblings, configurable card display and styling, person action menus, spouse-family grouping, and module-side ancestor expansion.
