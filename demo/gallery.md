@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Gallery of webtrees sites
-date: 2026-11-26
+date: 2026-12-22
 sitemap:
     priority: 0.80
 ---
@@ -48,6 +48,7 @@ These are examples of webtrees sites from around the world.  The list was last c
 | [Paul](https://www.helmutpaul.at) |[Faces](#1), [JC Imagebar](#2), [Vesta](#3)|Colors: Sage|2.2.6|at|anjop|
 | [Families of Rob Peters and Janice Johannsen](https://www.skatekey.net) |![Peters Genealogie](https://skatekey.net/local-files/logo.png) |Colors: Ash|2.2.6|[nl, us](https://skatekey.net/tree/peters/place-list)|[Rob Peters](mailto:makitso@gmail.com)|
 | [Rauhut, Gasnier](https://wt.rauhut.eu) | Le Grand Arbre Commun <br>[Faces](#1), [JC Imagebar](#2), [JC Treeview](#2) |JustLight|2.2.6|fr, de, us|[Andreas Rauhut](mailto:andreas@rauhut.eu)|
+| [Rhedey](https://rhedey.net/) | [Vesta](#3)|webtrees|2.2.6|hu|[Laszlo Rhedey](mailto:grhedey@gmail.com)|
 | [![ ](https://gustine.eu/gustine-2-100-gallery.webp)](https://gustine.eu) [Rivière, Freulon, Le Dû, Pillement](https://webtrees.gustine.eu) |[Vesta classic LaF, ext.relationships](#3),<br> [JC Treeview, Imagebar](#2), <br>[Magics charts](#8), <br>Sosa²⁰|JustLight|2.2.6|[fr](https://webtrees.gustine.eu/tree/Riviere-LeDu/place-list)|[Michel](mailto:gustine@ovh.fr)|
 | [Roach](https://fisharebest.webtrees.net) |Greg is the author of webtrees|webtrees|2.2.6|en|fisharebest|
 | [Rousselle-Roussel](https://rousselle-roussel.fr) |[Vesta](#3) |webtrees|2.2.6|fr|[JJR](mailto:j-jacques@rousselle-roussel.fr)|
@@ -80,7 +81,6 @@ These are examples of webtrees sites from around the world.  The list was last c
 | [Histoire et Généalogie des Fradin de Bellabre](https://www.bellabre.com) |  |JustLight|1.7.17|fr| |
 | &nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|
 | |<b>unavailable</b>| | | | |
-| [Rhedey](https://rhedey.net/) | [Vesta](#3)|webtrees|2.2.6|hu|[Laszlo Rhedey](mailto:grhedey@gmail.com)|
 | &nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|
 
 ## Reference to the mentioned THIRD-PARTY MODULES
