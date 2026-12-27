@@ -418,6 +418,12 @@ Note: This module only works as an extension to CCE. It is not intended to be ca
 
 ----------
 
+### Lineage name (nasab) - by ArabyHost - `2.2` - [website](https://arabyhost.com/en/hosting/webtrees/#the-lineage-name-nasab-module) - [source](https://github.com/arabyhost/webtrees-nasab)
+
+Shows the Arabic lineage name of an individual in the sidebar, built from the tree: محمود بن حسن بن علي السلحدار, or *Mahmoud bin Hassan bin Ali* for names in Latin letters. Each father in the name is a link, and one button copies it. A given-name field that already holds the father's name is recognised, adoptive and foster families are not used, and the name stops at the first person the visitor may not see.
+
+----------
+
 ### LinkEnhancer - by bschwede - `2.2` - [website](https://github.com/bschwede/linkenhancer)
 
 Cross-references to Gedcom datasets, Markdown editor, context-sensitive link to the GenWiki Webtrees manual
