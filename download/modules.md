@@ -787,6 +787,12 @@ The default installation contains default webtrees watermark image, some sample 
 
 ----------
 
+### WhatsApp - by ArabyBot - `2.2` - [website](https://arabybot.com/guides/webtrees-whatsapp?lang=en) - [source](https://github.com/arabybot/webtrees-whatsapp)
+
+Adds a "Send on WhatsApp" button to the "Share" window of an individual, and a WhatsApp link after the mobile numbers in the tree. Numbers written without a country code are read by the rules of the country you choose. For a private page the message holds only the address, without the name. No account, key or external script is needed.
+
+----------
+
 ### Webtrees User Page Title - by 0ldM4cM4n - 1.0.0 - [website](https://github.com/0ldM4cM4n/webtrees-user-page-title)
 
 This free Webtrees module personalizes the user page title by replacing the default generic "My page" heading with the actual name of the logged-in user. It offers two options for single-language English sites, and two options for multi-lingual sites.
