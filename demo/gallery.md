@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Gallery of webtrees sites
-date: 2026-12-27
+date: 2026-12-28
 sitemap:
     priority: 0.80
 ---
@@ -13,9 +13,9 @@ These are examples of webtrees sites from around the world.  The list was last c
 |---|---|---|---|---|---|
 | &nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|
 | |<b>2.2.x installations</b>| | | | |
-| [Amann, Huber, Jäger, Mathis](https://www.verwandten.info/wt1) |Stammbaum-Netzwerk,<br>access restricted to users|Xenea|2.2.8|[de](https://www.verwandten.info/wt1/index.php?route=%2Fwt1%2Ftree%2Fstb%2Fplace-list)|otmar.mayr|
+| [Amann, Huber, Jäger, Mathis](https://www.verwandten.info/wt1) |Stammbaum-Netzwerk:<br>access restricted to users|Xenea|2.2.8|[de](https://www.verwandten.info/wt1/index.php?route=%2Fwt1%2Ftree%2Fstb%2Fplace-list)|otmar.mayr|
 | [Barbel, Petit, Oger, Miannay](https://genealogie.barbel.synology.me/)|on a home NAS<br>[Faces, Reminder](#1), [GVExport](#4), [Fan chart](#8)|Colors: Coffe and Creme|2.2.8|[fr](https://genealogie.barbel.synology.me/index.php?route=%2Ftree%2Fbarbel-petit%2Fplace-list)|[Yannick Barbel](mailto:yannick.barbel@sfr.fr)|
-| [Bendinelli, Bargagna, Catassi, Landi](http://webtrees.bendinelliclaudio.it) |separate trees of Bendinelli, Bargagna and Catassi| Xenea | 2.2.7 | it |[Claudio Bendinelli](mailto:claudio@bendinelliclaudio.it)|
+| [Bendinelli, Bargagna, Catassi, Landi](http://webtrees.bendinelliclaudio.it) |separate trees of Bendinelli, Bargagna and Catassi| Xenea | 2.2.8 | it |[Claudio Bendinelli](mailto:claudio@bendinelliclaudio.it)|
 | [Bijlholt, Mulder, Bodewes, Smit](https://www.onsverleden.eu/webtrees/tree/bijlholt)|[GVExport](#4), [JC Treeview](#2), [Vesta](#3)|JustBlack|2.2.6|nl| Newbie67 |
 | [Les familles de Borso del Grappa](https://www.venarbol.net/borsodg31) |  |JustLight|2.2.6|it|[Nat_Bene](mailto:nvedovotto@outlook.fr)|
 | [Bournias, Μπουρνιάς](http://webtrees.bournias.net) |The Bournias family tree|minimal|2.2.6|gr|[Peter Anthony Bournias](mailto:pbournias@bournias.net)|
@@ -26,9 +26,9 @@ These are examples of webtrees sites from around the world.  The list was last c
 | [Chinn, Buchanan, 薛, Xhue](https://chinngroup.com/ancestors) |display PDFs and handle chinese names|Clouds|2.2.7|en|[Admin-Xue family](mailto:ftadmin-xue@chinngroup.com)|
 | [Dolman](https://www.dolman.fr) | [Stories](https://dolman.fr/module/stories/ShowList/dolman.ged) |Dolman (Custom)|2.2.8|[fr, en](https://dolman.fr/tree/dolman.ged/place-list)|[Jean-Louis](mailto:jbyvosges@gmail.com)|
 | [![ ](https://freris.de/public/sc1.jpg "Fobbe, Frese")](https://freris.de) <br> Fobbe, Frese, Rumpf, Tusche|less is more<br>[JC Imagebar](#2),<br> [Vesta(look and relationalships)](#3),<br> [GVExport](#4),<br> [Ricos charts](#8) |Rural|2.2.8|[de,...](https://freris.de/tree/frese/place-list)|[Franz Frese](mailto:frese@freris.de)|
-| [Groleau](https://unigen.us) | Heroes, Heritage, and History<br>[GVExport](#4), [JC Imagebar, JC Treeview](#2), [Repository Hierarchy](#5), [Vesta](#3)|JustLight|2.2.7|us|[WGroleau](mailto:Webmaster@UniGen.us)|
+| [Groleau](https://unigen.us) | Heroes, Heritage, and History<br>[GVExport](#4), [JC Imagebar, JC Treeview](#2), [Repository Hierarchy](#5), [Vesta](#3)|JustLight|2.2.8|us|[WGroleau](mailto:Webmaster@UniGen.us)|
 | [Happert, Lherminier, Deligand, Trovel](http://lherminier.fr/webtrees) | Famille LHERMINIER <br>  |webtrees|2.2.8|fr|[Alain Lherminier](mailto:a.lherminier@free.fr)|
-| [Hartenthaler, Mauz, Tschichholz](https://ahnen.hartenthaler.eu) |[Faces](#1), [GVExport](#4), [MultiTreeview, Extended Interactive Treeview](#7), [JC Imagebar, JC Treeview](#2), JP ManualMenu, [Repository Hierarchy](#5), [Vesta](#3), FAQ, [Extended Family](#6)|JustLight|2.2.7|de, at|[Hermann Hartenthaler](mailto:hermann@hartenthaler.de)|
+| [Hartenthaler, Mauz, Tschichholz](https://ahnen.hartenthaler.eu) |[Faces](#1), [GVExport](#4), [MultiTreeview, Extended Interactive Treeview](#7), [JC Imagebar, JC Treeview](#2), JP ManualMenu, [Repository Hierarchy](#5), [Vesta](#3), FAQ, [Extended Family](#6)|JustLight|2.2.8|de, at|[Hermann Hartenthaler](mailto:hermann@hartenthaler.de)|
 | [Heiler, Heck, Offermann, Lauscher](https://www.heiler-ahnen.de) |[Stories](https://www.heiler-ahnen.de/webtrees/module/stories/ShowList/heiler), [JC Menu](https://www.heiler-ahnen.de/webtrees/tree/heiler/jc-simple-menu-1/historisches), [JC treeview](https://www.heiler-ahnen.de/webtrees/tree/heiler/jc-fancy-treeview/I0842/christian-heck/descendants/1), [Vesta GOV, Facts](#3)|[ArgonLight](#9)|2.2.8|[de](https://www.heiler-ahnen.de/webtrees/tree/heiler/place-list)|[Jürgen Heiler (wt intern)](https://www.heiler-ahnen.de/webtrees/tree/heiler/contact?to=ahnenforscher)|
 | [Helmerich, Wagner, Pömpner, Schindler](https://helmerich.family)| |webtrees with own logo|2.2.6|de|[Florian Helmerich](mailto:hi@fhelmerich.de)|
 | [Hemprich](https://www.familienforschung-hemprich.de/index.php/en/hemprich-pedigree) |Embedded in Joomla<br>[Vesta](#3)|Colors: Ash|2.2.6|[de](https://www.familienforschung-hemprich.de/webtrees2/index.php?route=%2Fwebtrees2%2Ftree%2Fhemprich%2Fvesta-place-list&place_id=0&sharedPlaces=1)|[Markus Hemprich](mailto:webmaster@familienforschung-hemprich.de)|
@@ -38,17 +38,17 @@ These are examples of webtrees sites from around the world.  The list was last c
 | [Jones, Herrell](https://www.jonesipedia.com) | |Jonesipedia (Custom)|2.2.6|us|[Jones admin](mailto:admin@jonesipedia.com)|
 | [Knegt, Honig, Chacutu, Bang-a-Foe](https://wijzijnfamilie.nl) | Wij zijn familie <br> [JC-modules Author](#2) |JustLight|2.2.6|[nl](https://wijzijnfamilie.nl/tree/wijzijnfamilie/place-list)|JustCarmen|
 | [Lato-Sobolewski Family Tree](https://www.familytree.latoga.com) | |webtrees|2.2.6|pl|[Greg Lato](mailto:greg@latoga.com)|
-| [Malkins](https://wt-malkins.alineofmalkins.com/tree/wtmalkins) |[A Line of Malkins in Nu Tirani - New Zealand](https://wt-malkins.alineofmalkins.com/tree/wtmalkins) |Custom Theme|2.2.7|nz, gb|[Rick Malkins](mailto:rick@alineofmalkins.com)|
-| [Meyer, Jansen](https://stammbaum.anverwandte.info) |[FAQ](https://stammbaum.anverwandte.info/module/faq/Show/anverwandte)|Xenea|2.2.6|[de](https://stammbaum.anverwandte.info/tree/anverwandte/place-list)|[Klemens Miehe](mailto:klemens@miehe.de)|
+| [Malkins](https://wt-malkins.alineofmalkins.com/tree/wtmalkins) |[A Line of Malkins in Nu Tirani - New Zealand](https://wt-malkins.alineofmalkins.com/tree/wtmalkins) |Custom Theme|2.2.8|nz, gb|[Rick Malkins](mailto:rick@alineofmalkins.com)|
+| [Meyer, Jansen](https://stammbaum.anverwandte.info) |[FAQ](https://stammbaum.anverwandte.info/module/faq/Show/anverwandte)|Xenea|2.2.8|[de](https://stammbaum.anverwandte.info/tree/anverwandte/place-list)|[Klemens Miehe](mailto:klemens@miehe.de)|
 | [Nemmers, Herrig, Strong](https://genealogy.dbq-andersons.com) |[Vesta LaF](#3)| Rural |2.2.6| us |[Bill Anderson](mailto:ona.andersons@gmail.com)|
-| [Neumann-Korsgaard](https://iverneumann.no/webtrees) |Ancestors of Iver Neumann-Korsgaard<br>[Stories](https://iverneumann.no/webtrees/index.php?route=%2Fwebtrees%2Fmodule%2Fstories%2FShowList%2FAncestorsofIverNeumann), [FAQ](https://iverneumann.no/webtrees/index.php?route=%2Fwebtrees%2Fmodule%2Ffaq%2FShow%2FAncestorsofIverNeumann)|webtrees|2.2.7|no|[Iver Neumann-Korsgaard](mailto:iver@iverneumann.no)|
+| [Neumann-Korsgaard](https://iverneumann.no/webtrees) |Ancestors of Iver Neumann-Korsgaard<br>[Stories](https://iverneumann.no/webtrees/index.php?route=%2Fwebtrees%2Fmodule%2Fstories%2FShowList%2FAncestorsofIverNeumann), [FAQ](https://iverneumann.no/webtrees/index.php?route=%2Fwebtrees%2Fmodule%2Ffaq%2FShow%2FAncestorsofIverNeumann)|webtrees|2.2.8|no|[Iver Neumann-Korsgaard](mailto:iver@iverneumann.no)|
 | [Nusselt, Müller, Bauer](https://family.nusselt.de) |<br>[JC Imagebar](#2), [JC Treeview](#2), [Vesta](#3)|JustLight|2.2.8|de|[Alexander Nusselt](mailto:webmaster@familienforschung-nusselt.de)|
 | [![ ](https://visitusinmaputo.com/webtree/CalHist000.jpg "Våre familier")](https://visitusinmaputo.com/webtree) <br> [Our Families](https://visitusinmaputo.com/webtree) |Our families <br> Våre familier<br>[JC Treeview](#2), [Vesta](#3), [Magics charts](#8), Primer Theme|Farbwelten|2.2.8|[no](https://visitusinmaputo.com/webtree/tree/familie/place-list)|[HRN](mailto:post@visitusinmaputo.com)|
 | [Orchard](https://www.ourkin.org) | |webtrees|2.2.6|au|[Michael Grocott](mailto:diveboy@gmail.com)|
 | [Osborne, Waghorn, Shearman, Firth](https://our-families.info) |Our Families: People, Places & History|our-families (Custom)|2.2.6|en|[Nigel Osborne](mailto:kiwi3685@me.com)|
 | [Paul](https://www.helmutpaul.at) |[Faces](#1), [JC Imagebar](#2), [Vesta](#3)|Colors: Sage|2.2.7|at|anjop|
 | [Families of Rob Peters and Janice Johannsen](https://www.skatekey.net) |![Peters Genealogie](https://skatekey.net/local-files/logo.png) |Colors: Ash|2.2.7|[nl, us](https://skatekey.net/tree/peters/place-list)|[Rob Peters](mailto:makitso@gmail.com)|
-| [Rauhut, Gasnier](https://wt.rauhut.eu) | Le Grand Arbre Commun <br>[Faces](#1), [JC Imagebar](#2), [JC Treeview](#2) |JustLight|2.2.7|fr, de, us|[Andreas Rauhut](mailto:andreas@rauhut.eu)|
+| [Rauhut, Gasnier](https://wt.rauhut.eu) | Le Grand Arbre Commun <br>[Faces](#1), [JC Imagebar](#2), [JC Treeview](#2) |JustLight|2.2.8|fr, de, us|[Andreas Rauhut](mailto:andreas@rauhut.eu)|
 | [Rhedey](https://rhedey.net/) | [Vesta](#3)|webtrees|2.2.8|hu|[Laszlo Rhedey](mailto:grhedey@gmail.com)|
 | [![ ](https://gustine.eu/gustine-2-100-gallery.webp)](https://gustine.eu) [Rivière, Freulon, Le Dû, Pillement](https://webtrees.gustine.eu) |[Vesta classic LaF, ext.relationships](#3),<br> [JC Treeview, Imagebar](#2), <br>[Magics charts](#8), <br>Sosa²⁰|JustLight|2.2.8|[fr](https://webtrees.gustine.eu/tree/Riviere-LeDu/place-list)|[Michel](mailto:gustine@ovh.fr)|
 | [Roach](https://fisharebest.webtrees.net) |Greg is the author of webtrees|webtrees|2.2.8|en|fisharebest|
@@ -56,7 +56,7 @@ These are examples of webtrees sites from around the world.  The list was last c
 | [Schmidt, Hübl, Bühler, Маринова](https://www.proavitus.de) | proavitus - von den Vorfahren geerbt<br>[Vesta](#3), [JC Treeview](#2), [Faces](#1), [JC Imagebar](#2), [GVExport](#4), FAQ, [Multi Treeview](#7)|JustLight|2.2.8|[de,cz,...](https://proavitus.de/tree/proavitus/vesta-place-list)|[ungeahnt](mailto:webtrees@proavitus.de)|
 | [Schreiter](https://genealogie.schreiter.info) | |JustLight|2.2.6|de|[Axel Schreiter](mailto:axel@schreiter.info)|
 | [Simmons](http://www.josephsimmons.com) | Marilyn Simmons Family Tree |webtrees|2.2.6|[bm](https://www.josephsimmons.com/index.php?route=%2Ftree%2FV2%2Fplace-list)|[Joseph Simmons](mailto:jasimmons47@gmail.com)|
-| [Strickler, Hofmann, Schaerer, Treichler](https://strickler.info/webtrees) | Strickler Familie |webtrees|2.2.7|de|[Hansjakob Strickler (wt intern)](https://www.strickler.info/startseite/ueber-uns/kontakte/strickler-hansjakob/)|
+| [Strickler, Hofmann, Schaerer, Treichler](https://strickler.info/webtrees) | Strickler Familie |webtrees|2.2.8|de|[Hansjakob Strickler (wt intern)](https://www.strickler.info/startseite/ueber-uns/kontakte/strickler-hansjakob/)|
 | [Todd](https://webtrees.mstevetodd.com) |  |JustLight|2.2.8|us| [Steve Todd](mailto:mstevetodd@gmail.com) |
 | [Verrips](https://verrips.com) | |Xenea|2.2.6|nl|[Pieter Verrips](mailto:info@pverrips.nl)|
 | [Woodhouse, Giles, Kitching, Banfield](https://www.timbershack.co.uk) | Timbershack family history |F.A.B.|2.2.6|uk, scot|[Chris Woodhouse](mailto:timbershack@gmail.com)|
