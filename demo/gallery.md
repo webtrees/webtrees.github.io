@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Gallery of webtrees sites
-date: 2026-12-28
+date: 2026-12-29
 sitemap:
     priority: 0.80
 ---
@@ -17,7 +17,7 @@ These are examples of webtrees sites from around the world.  The list was last c
 | [Barbel, Petit, Oger, Miannay](https://genealogie.barbel.synology.me/)|on a home NAS<br>[Faces, Reminder](#1), [GVExport](#4), [Fan chart](#8)|Colors: Coffe and Creme|2.2.8|[fr](https://genealogie.barbel.synology.me/index.php?route=%2Ftree%2Fbarbel-petit%2Fplace-list)|[Yannick Barbel](mailto:yannick.barbel@sfr.fr)|
 | [Bendinelli, Bargagna, Catassi, Landi](http://webtrees.bendinelliclaudio.it) |separate trees of Bendinelli, Bargagna and Catassi| Xenea | 2.2.8 | it |[Claudio Bendinelli](mailto:claudio@bendinelliclaudio.it)|
 | [Bijlholt, Mulder, Bodewes, Smit](https://www.onsverleden.eu/webtrees/tree/bijlholt)|[GVExport](#4), [JC Treeview](#2), [Vesta](#3)|JustBlack|2.2.6|nl| Newbie67 |
-| [Les familles de Borso del Grappa](https://www.venarbol.net/borsodg31) |  |JustLight|2.2.6|it|[Nat_Bene](mailto:nvedovotto@outlook.fr)|
+| [Les familles de Borso del Grappa](https://www.venarbol.net/borsodg31) |  |JustLight|2.2.8|it|[Nat_Bene](mailto:nvedovotto@outlook.fr)|
 | [Bournias, Μπουρνιάς](http://webtrees.bournias.net) |The Bournias family tree|minimal|2.2.6|gr|[Peter Anthony Bournias](mailto:pbournias@bournias.net)|
 | ![ ](https://przodkowie.net/media/inne/drzewo_logo.png) [Bożyczko, Mackiewicz, Chara, Kotowicz](https://przodkowie.net) |public access restricted to surnames|Colors: Ash|2.2.8|pl|[Andrzej Piszczako](mailto:andpisz@gmail.com)|
 | [Vermell](https://www.calvermell.cat/webtrees) | Cal Vermell<br>[Faces](#1), [Stories](https://www.calvermell.cat/webtrees/module/stories/ShowList/Cal%20Vermell.ged)|Colors: Belgian Chocolate|2.2.6|cat|[Pep Planas Vilà](mailto:jplanes@calvermell.cat)|
@@ -33,9 +33,9 @@ These are examples of webtrees sites from around the world.  The list was last c
 | [Helmerich, Wagner, Pömpner, Schindler](https://helmerich.family)| |webtrees with own logo|2.2.6|de|[Florian Helmerich](mailto:hi@fhelmerich.de)|
 | [Hemprich](https://www.familienforschung-hemprich.de/index.php/en/hemprich-pedigree) |Embedded in Joomla<br>[Vesta](#3)|Colors: Ash|2.2.6|[de](https://www.familienforschung-hemprich.de/webtrees2/index.php?route=%2Fwebtrees2%2Ftree%2Fhemprich%2Fvesta-place-list&place_id=0&sharedPlaces=1)|[Markus Hemprich](mailto:webmaster@familienforschung-hemprich.de)|
 | [Hermsdorf, Hermsdörfer, Walter, Schindler](https://hermsdoerfer.familyds.com/webtrees) |  |Colors: Belgian Chocolate|2.2.6|de|[Dietmar Hermsdörfer](mailto:dietmar.hermsdoerfer@gmail.com)|
-| [![ ](https://www.thespiegels.com/ourtree/public/logos/L_ourtree_lp.jpg "Jeske, Spiegel, Awe, Exter")](https://ourtree.thespiegels.com) <br> [Jeske, Spiegel, Awe, Exter](https://ourtree.thespiegels.com) |[Magics charts](#8)|F.A.B.|2.2.7|[de, us](https://ourtree.thespiegels.com/tree/1/place-list/0?action2=list)|[Bogie](mailto:ourtree@thespiegels.com)|
+| [![ ](https://www.thespiegels.com/ourtree/public/logos/L_ourtree_lp.jpg "Jeske, Spiegel, Awe, Exter")](https://ourtree.thespiegels.com) <br> [Jeske, Spiegel, Awe, Exter](https://ourtree.thespiegels.com) |[Magics charts](#8)|F.A.B.|2.2.8|[de, us](https://ourtree.thespiegels.com/tree/1/place-list/0?action2=list)|[Bogie](mailto:ourtree@thespiegels.com)|
 | [Gentelet - Jeantelet, Canal](https://www.jeantelet.fr/webtrees/index.php) | Généalogie des Jeantelet - Canal<br><br>Several Trees|webtrees|2.2.6|fr|[Eric Jeantelet](mailto:eric@jeantelet.fr)|
-| [Jones, Herrell](https://www.jonesipedia.com) | |Jonesipedia (Custom)|2.2.6|us|[Jones admin](mailto:admin@jonesipedia.com)|
+| [Jones, Herrell](https://www.jonesipedia.com) | |Jonesipedia (Custom)|2.2.8|us|[Jones admin](mailto:admin@jonesipedia.com)|
 | [Knegt, Honig, Chacutu, Bang-a-Foe](https://wijzijnfamilie.nl) | Wij zijn familie <br> [JC-modules Author](#2) |JustLight|2.2.6|[nl](https://wijzijnfamilie.nl/tree/wijzijnfamilie/place-list)|JustCarmen|
 | [Lato-Sobolewski Family Tree](https://www.familytree.latoga.com) | |webtrees|2.2.6|pl|[Greg Lato](mailto:greg@latoga.com)|
 | [Malkins](https://wt-malkins.alineofmalkins.com/tree/wtmalkins) |[A Line of Malkins in Nu Tirani - New Zealand](https://wt-malkins.alineofmalkins.com/tree/wtmalkins) |Custom Theme|2.2.8|nz, gb|[Rick Malkins](mailto:rick@alineofmalkins.com)|
@@ -46,8 +46,8 @@ These are examples of webtrees sites from around the world.  The list was last c
 | [![ ](https://visitusinmaputo.com/webtree/CalHist000.jpg "Våre familier")](https://visitusinmaputo.com/webtree) <br> [Our Families](https://visitusinmaputo.com/webtree) |Our families <br> Våre familier<br>[JC Treeview](#2), [Vesta](#3), [Magics charts](#8), Primer Theme|Farbwelten|2.2.8|[no](https://visitusinmaputo.com/webtree/tree/familie/place-list)|[HRN](mailto:post@visitusinmaputo.com)|
 | [Orchard](https://www.ourkin.org) | |webtrees|2.2.6|au|[Michael Grocott](mailto:diveboy@gmail.com)|
 | [Osborne, Waghorn, Shearman, Firth](https://our-families.info) |Our Families: People, Places & History|our-families (Custom)|2.2.6|en|[Nigel Osborne](mailto:kiwi3685@me.com)|
-| [Paul](https://www.helmutpaul.at) |[Faces](#1), [JC Imagebar](#2), [Vesta](#3)|Colors: Sage|2.2.7|at|anjop|
-| [Families of Rob Peters and Janice Johannsen](https://www.skatekey.net) |![Peters Genealogie](https://skatekey.net/local-files/logo.png) |Colors: Ash|2.2.7|[nl, us](https://skatekey.net/tree/peters/place-list)|[Rob Peters](mailto:makitso@gmail.com)|
+| [Paul](https://www.helmutpaul.at) |[Faces](#1), [JC Imagebar](#2), [Vesta](#3)|Colors: Sage|2.2.8|at|anjop|
+| [Families of Rob Peters and Janice Johannsen](https://www.skatekey.net) |![Peters Genealogie](https://skatekey.net/local-files/logo.png) |Colors: Ash|2.2.8|[nl, us](https://skatekey.net/tree/peters/place-list)|[Rob Peters](mailto:makitso@gmail.com)|
 | [Rauhut, Gasnier](https://wt.rauhut.eu) | Le Grand Arbre Commun <br>[Faces](#1), [JC Imagebar](#2), [JC Treeview](#2) |JustLight|2.2.8|fr, de, us|[Andreas Rauhut](mailto:andreas@rauhut.eu)|
 | [Rhedey](https://rhedey.net/) | [Vesta](#3)|webtrees|2.2.8|hu|[Laszlo Rhedey](mailto:grhedey@gmail.com)|
 | [![ ](https://gustine.eu/gustine-2-100-gallery.webp)](https://gustine.eu) [Rivière, Freulon, Le Dû, Pillement](https://webtrees.gustine.eu) |[Vesta classic LaF, ext.relationships](#3),<br> [JC Treeview, Imagebar](#2), <br>[Magics charts](#8), <br>Sosa²⁰|JustLight|2.2.8|[fr](https://webtrees.gustine.eu/tree/Riviere-LeDu/place-list)|[Michel](mailto:gustine@ovh.fr)|
