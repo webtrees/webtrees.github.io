@@ -49,6 +49,7 @@ If you have any problems with these installers, please contact the provider dire
 * [Fedora Copr][COPR]
 * [Proxmox][PROXMOXHELPER]
 * [Weeny Cloud][WEENY]
+* [Pethost][PETHOST]
 * [Simafri managed VPS (guide)][SIMAFRI]
 
 [DOCKER]: https://hub.docker.com/r/dtjs48jkt/webtrees
@@ -64,4 +65,5 @@ If you have any problems with these installers, please contact the provider dire
 [COPR]: https://copr.fedorainfracloud.org/coprs/castedo/webtrees
 [PROXMOXHELPER]: https://community-scripts.org/scripts/webtrees
 [WEENY]: https://weeny.cloud/recipes/webtrees
+[PETHOST]: https://pethost.dev/templates/webtrees/
 [SIMAFRI]: https://www.simafri.com/en/guides/self-host-webtrees/
