@@ -3,7 +3,7 @@ layout: post
 title:  "webtrees 2.2.6 released"
 date:   2026-04-29
 sitemap:
-priority: 1.0
+priority: 0.7
 ---
 
 webtrees 2.2.6 is now available for download.

@@ -47,6 +47,12 @@ This free module is a clean, simple admin utility that exports a concise list of
 
 ----------
 
+### Ancestor and Descendant Maps with Arrows - by Ralph Anthes - `2.2` - [website](https://github.com/RalphAnthes/webtrees_addon_asc_desc_map)
+
+Two modules that show the places of the ancestors or descendants on a map, with curved arrows leading away from the main person and the generation on each arrow. Nearby places are grouped depending on the zoom level. Anyone on the map with further ancestors or descendants can be made the new main person. Respects privacy. In English and German.
+
+----------
+
 ### Ancestral Origins - by Larry Bislew - `2.2` - [website](https://github.com/bislewl/webtrees-ancestral-origins)
 
 Adds an "Origins" tab to each individual's page with a pie chart of where their ancestors came from, worked out from the birthplaces in the family tree (not from DNA). Each parent counts for half, each grandparent a quarter, and so on; each line counts toward the earliest known ancestor's birthplace country, NATI (nationality) fact, or an administrator's place rule (e.g. "Tolna = German (Danube Swabian)"). Respects privacy.
@@ -68,6 +74,14 @@ A theme for the webtrees based on the Argon Design System.
 ### ArgonLight Theme - by Evan Galli (06Games) - `2.1` - `2.2` - [website](https://github.com/06Games/Webtrees-ArgonLight)
 
 A modern light theme based on the Argon Design System.
+
+----------
+
+### Asyntai AI Assistant - by [Asyntai](https://asyntai.com) - `2.1` - `2.2` - [website](https://asyntai.com/documentation/integrations/webtrees/)
+
+Adds an AI chat to the pages of your site. It answers your visitors from your own content, in more than 80 languages.
+The control panel does not get the chat, and you can show it to visitors only.
+Needs an Asyntai account. The free plan is enough to start.
 
 ----------
 
@@ -155,6 +169,12 @@ Based on the options set by the admin, this tool scans a Webtrees family tree an
 An alternative to the built-in webtrees descendants chart. Built with D3.js, it renders an
 attractive, interactive chart of up to 25 generations with pan and zoom, configurable
 colours and PNG/SVG export.
+
+----------
+
+### Direct Ancestor Paths - by Gerrit van Doorn - `2.1` - `2.2` - [website](https://github.com/ghvandoorn/webtrees-direct-ancestors)
+
+A standalone chart module that finds and visualizes all direct ancestor/descendant paths between one or more descendants and a target ancestor — designed for trees with pedigree collapse. Displays either an interactive merged DAG diagram (using native webtrees chart boxes with generation alignment, convergence and shared-ancestor badges, optional spouses, fullscreen mode, and SVG/PNG export with optional age-based anonymization) or a shortest-first path list, along with the direct-path Coefficient of Relationship contribution.
 
 ----------
 
@@ -418,6 +438,12 @@ Note: This module only works as an extension to CCE. It is not intended to be ca
 
 ----------
 
+### Lineage name (nasab) - by ArabyHost - `2.2` - [website](https://arabyhost.com/en/hosting/webtrees/#the-lineage-name-nasab-module) - [source](https://github.com/arabyhost/webtrees-nasab)
+
+Shows the Arabic lineage name of an individual in the sidebar, built from the tree: محمود بن حسن بن علي السلحدار, or *Mahmoud bin Hassan bin Ali* for names in Latin letters. Each father in the name is a link, and one button copies it. A given-name field that already holds the father's name is recognised, adoptive and foster families are not used, and the name stops at the first person the visitor may not see.
+
+----------
+
 ### LinkEnhancer - by bschwede - `2.2` - [website](https://github.com/bschwede/linkenhancer)
 
 Cross-references to Gedcom datasets, Markdown editor, context-sensitive link to the GenWiki Webtrees manual
@@ -516,6 +542,12 @@ The news management system allows users to attach images to their news posts, en
 ### Telegram - by Tywed - `2.2` - [website](https://github.com/Tywed/telegram)
 
 This custom webtrees module sends notifications to Telegram about significant family events, such as birthdays and anniversaries (and many others), based on data from your webtrees installation.
+
+----------
+
+### Telegram Tree - by Sergey Nazarov - `2.2` - [website](https://github.com/serjnazarov/webtrees-telegram-tree)
+
+Turns a Telegram bot into a family-tree assistant: find a person and receive a PNG chart of their ancestors, descendants or an hourglass tree; get birthdays, wedding anniversaries and memorial dates; ask how two people are related; view a “me in the tree” card and tree statistics. Privacy settings are respected. Works on ordinary shared hosting — a single Cron URL handles incoming updates and the digest, with no SSH or `exec()` required.
 
 ----------
 
@@ -711,7 +743,7 @@ An interactive map with a timeline for exploring the geographic history of your 
 
 ----------
 
-### Topola Interactive Tree - by PeWu - `1.7` - `2.0` - [website](https://github.com/PeWu/topola-webtrees)
+### Topola Interactive Tree - by PeWu - `1.7` - `2.2` - [website](https://github.com/PeWu/topola-webtrees)
 
 An interactive tree, showing ancestors and descendants.
 
@@ -784,6 +816,12 @@ This custom module changes the default position of the watermark image. The posi
 To position watermarks left or right use white space in the watermark image to pad the text or symbol left or right.
 
 The default installation contains default webtrees watermark image, some sample images and a Photshop PSD template image as a basis for your own personalized watermarks.
+
+----------
+
+### WhatsApp - by ArabyBot - `2.2` - [website](https://arabybot.com/guides/webtrees-whatsapp?lang=en) - [source](https://github.com/arabybot/webtrees-whatsapp)
+
+Adds a "Send on WhatsApp" button to the "Share" window of an individual, and a WhatsApp link after the mobile numbers in the tree. Numbers written without a country code are read by the rules of the country you choose. For a private page the message holds only the address, without the name. No account, key or external script is needed.
 
 ----------
 

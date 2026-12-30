@@ -50,6 +50,7 @@ If you have any problems with these installers, please contact the provider dire
 * [Proxmox][PROXMOXHELPER]
 * [Weeny Cloud][WEENY]
 * [Pethost][PETHOST]
+* [Simafri managed VPS (guide)][SIMAFRI]
 
 [DOCKER]: https://hub.docker.com/r/dtjs48jkt/webtrees
 [DOCKERCOMPOSE]: https://hub.docker.com/r/nathanvaughn/webtrees
@@ -65,3 +66,4 @@ If you have any problems with these installers, please contact the provider dire
 [PROXMOXHELPER]: https://community-scripts.org/scripts/webtrees
 [WEENY]: https://weeny.cloud/recipes/webtrees
 [PETHOST]: https://pethost.dev/templates/webtrees/
+[SIMAFRI]: https://www.simafri.com/en/guides/self-host-webtrees/
