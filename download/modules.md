@@ -424,6 +424,12 @@ Note: This module only works as an extension to CCE. It is not intended to be ca
 
 ----------
 
+### Lineage name (nasab) - by ArabyHost - `2.2` - [website](https://arabyhost.com/en/hosting/webtrees/#the-lineage-name-nasab-module) - [source](https://github.com/arabyhost/webtrees-nasab)
+
+Shows the Arabic lineage name of an individual in the sidebar, built from the tree: محمود بن حسن بن علي السلحدار, or *Mahmoud bin Hassan bin Ali* for names in Latin letters. Each father in the name is a link, and one button copies it. A given-name field that already holds the father's name is recognised, adoptive and foster families are not used, and the name stops at the first person the visitor may not see.
+
+----------
+
 ### LinkEnhancer - by bschwede - `2.2` - [website](https://github.com/bschwede/linkenhancer)
 
 Cross-references to Gedcom datasets, Markdown editor, context-sensitive link to the GenWiki Webtrees manual
@@ -790,6 +796,12 @@ This custom module changes the default position of the watermark image. The posi
 To position watermarks left or right use white space in the watermark image to pad the text or symbol left or right.
 
 The default installation contains default webtrees watermark image, some sample images and a Photshop PSD template image as a basis for your own personalized watermarks.
+
+----------
+
+### WhatsApp - by ArabyBot - `2.2` - [website](https://arabybot.com/guides/webtrees-whatsapp?lang=en) - [source](https://github.com/arabybot/webtrees-whatsapp)
+
+Adds a "Send on WhatsApp" button to the "Share" window of an individual, and a WhatsApp link after the mobile numbers in the tree. Numbers written without a country code are read by the rules of the country you choose. For a private page the message holds only the address, without the name. No account, key or external script is needed.
 
 ----------
 
