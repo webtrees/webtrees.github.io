@@ -47,6 +47,12 @@ This free module is a clean, simple admin utility that exports a concise list of
 
 ----------
 
+### Ancestor and Descendant Maps with Arrows - by Ralph Anthes - `2.2` - [website](https://github.com/RalphAnthes/webtrees_addon_asc_desc_map)
+
+Two modules that show the places of the ancestors or descendants on a map, with curved arrows leading away from the main person and the generation on each arrow. Nearby places are grouped depending on the zoom level. Anyone on the map with further ancestors or descendants can be made the new main person. Respects privacy. In English and German.
+
+----------
+
 ### Ancestral Origins - by Larry Bislew - `2.2` - [website](https://github.com/bislewl/webtrees-ancestral-origins)
 
 Adds an "Origins" tab to each individual's page with a pie chart of where their ancestors came from, worked out from the birthplaces in the family tree (not from DNA). Each parent counts for half, each grandparent a quarter, and so on; each line counts toward the earliest known ancestor's birthplace country, NATI (nationality) fact, or an administrator's place rule (e.g. "Tolna = German (Danube Swabian)"). Respects privacy.
