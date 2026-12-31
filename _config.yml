@@ -5,10 +5,10 @@ email: greg@subaqua.co.uk
 description: >
   webtrees is a web application that allows you to publish your genealogy online,
   collaborate with family members and take control of your data.
-latest_version: "2.2.7"
+latest_version: "2.2.9"
 latest_version_23: "dev-develop"
-latest_version_22: "2.2.7"
-latest_version_21: "2.1.27"
+latest_version_22: "2.2.9"
+latest_version_21: "2.1.29"
 latest_version_20: "2.0.26"
 latest_version_17: "1.7.20"
 latest_version_14: "1.4.6"
