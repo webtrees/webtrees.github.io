@@ -627,15 +627,75 @@ It supports links to webtrees individuals, families, sources and media, automati
 
 ----------
 
+### Potts Family Contributions - by Jason Potts (PottsNet) - `2.2` - [website](https://github.com/PottsNet/potts-family-contributions)
+
+Allows relatives and visitors to submit corrections, family information, stories, source references, media identifications and supporting documents. Tree managers review contributions in a dedicated inbox with links to the relevant records; the module does not automatically change GEDCOM data or media.
+
+----------
+
+### Potts Help Centre - by Jason Potts (PottsNet) - `2.2` - [website](https://github.com/PottsNet/potts-help-centre)
+
+Provides a tree-specific help centre with separate guidance for visitors and registered members, searchable articles, contextual help links, multilingual articles and administrator-editable content. Includes optional new-member welcome email tools.
+
+----------
+
+### Potts Hero Slideshow - by Jason Potts (PottsNet) - `2.2` - [website](https://github.com/PottsNet/potts-hero-slideshow)
+
+Adds a configurable, tree-specific homepage hero banner with photographs, captions, buttons, image styles and slideshow transitions. Works as a standalone block with any webtrees 2.2 theme, with optional enhanced placement in Potts Modern Theme.
+
+----------
+
+### Potts Historical Facts - by Jason Potts (PottsNet) - `2.2` - [website](https://github.com/PottsNet/potts-historical-facts)
+
+Displays sourced regional historical events alongside an individual's life events. Visitors can choose historical collections, filter by lifetime or recorded country of residence and optionally display ages at historical events. Supports custom CSV collections.
+
+----------
+
 ### Potts Modern Theme - by Jason Potts (PottsNet) - `2.2` - [website](https://github.com/PottsNet/potts-modern-theme)
 
 A responsive and configurable heritage theme for webtrees 2.2. It provides modern navigation, flexible home-page layouts, biography-focused individual pages, coordinated colour and typography options and improved desktop, tablet and mobile presentation. It works as a standalone theme and requires no changes to webtrees core files.
 
 ----------
 
+### Potts Narrative Ancestor Book - by Jason Potts (PottsNet) - `2.2` - [website](https://github.com/PottsNet/potts-narrative-ancestor-book)
+
+Generates personalised chronological ancestor books from visible GEDCOM events, notes and media. Supports personal or neutral narrative wording, photographs, privacy-aware output, printable pages and downloadable HTML.
+
+----------
+
 ### Potts On This Day Email - by Jason Potts (PottsNet) - `2.2` - [website](https://github.com/PottsNet/potts_on_this_day_email)
 
 Sends personalised daily anniversary emails to registered users who opt in. It uses webtrees privacy permissions and relationship filtering, supports births, deaths and marriages and provides a secure scheduler endpoint for daily delivery.
+
+----------
+
+### Potts Recent Changes - by Jason Potts (PottsNet) - `2.2` - [website](https://github.com/PottsNet/potts-recent-changes)
+
+Adds a tree-manager-only dashboard block showing recent record changes, who made them, status and a readable summary. Includes filtering and direct links to affected records and the webtrees change-management pages.
+
+----------
+
+### Potts Relationship Context - by Jason Potts (PottsNet) - `2.2` - [website](https://github.com/PottsNet/potts-relationship-context)
+
+Adds a relationship summary to individual pages based on the visitor's linked or favourite individual, a public reference person or the tree root. Optionally adds missing relationship labels to close-relative and associate events and links to the built-in relationship chart.
+
+----------
+
+### Potts Relationship Matrix - by Jason Potts (PottsNet) - `2.2` - [website](https://github.com/PottsNet/potts-relationship-matrix)
+
+Explores relationships between up to eight selected individuals using an interactive matrix and graphical relationship views. Supports common-ancestor and broader family-link paths, multiple relationship routes and people linked to a photograph, using webtrees privacy rules.
+
+----------
+
+### Potts SEO Helper - by Jason Potts (PottsNet) - `2.2` - [website](https://github.com/PottsNet/potts-seo-helper)
+
+Provides search-engine and social-sharing metadata, structured data, sitemaps, robots.txt assistance, public surname landing pages and an SEO health check. Public person entries use visitor-level privacy permissions and canonical webtrees profile URLs.
+
+----------
+
+### Potts Source Finder - by Jason Potts (PottsNet) - `2.2` - [website](https://github.com/PottsNet/potts-source-finder)
+
+Adds a research tab that builds targeted search links for genealogy and archive websites from the name, dates, places and events visible to the current viewer. It provides direct or assisted searches without scraping websites or automatically importing records.
 
 ----------
 
